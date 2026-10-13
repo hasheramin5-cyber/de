@@ -1,2 +1,3 @@
-# de
-where there is decoding there is encoding, yo !!
+# de (de'code)
+
+where there is decoding there is encoding, Yoo...
