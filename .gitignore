@@ -3,7 +3,6 @@
 *.exe
 *.out
 *.app
-src/caesar.c
 src/output/
 
 # === Python ===
